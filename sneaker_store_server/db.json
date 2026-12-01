@@ -1,0 +1,137 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Air Force 1",
+      "brand": "Nike",
+      "category": "men",
+      "price": 7495,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+      "description": "A classic sneaker designed for everyday comfort and timeless style."
+    },
+    {
+      "id": 2,
+      "name": "Suede Classic",
+      "brand": "Puma",
+      "category": "men",
+      "price": 5999,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "description": "A comfortable sneaker with a classic streetwear design."
+    },
+    {
+      "id": 3,
+      "name": "Air Max 90",
+      "brand": "Nike",
+      "category": "women",
+      "price": 9995,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2",
+      "description": "A stylish sneaker combining comfort and modern design."
+    },
+    {
+      "id": 4,
+      "name": "Club C 85",
+      "brand": "Reebok",
+      "category": "women",
+      "price": 6499,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1560343090-f0409e92791a",
+      "description": "A minimal sneaker perfect for everyday outfits."
+    },
+    {
+      "id": 5,
+      "name": "Samba OG",
+      "brand": "Adidas",
+      "category": "unisex",
+      "price": 10999,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5",
+      "description": "An iconic sneaker featuring a timeless retro design."
+    },
+    {
+      "id": 6,
+      "name": "Old Skool",
+      "brand": "Vans",
+      "category": "unisex",
+      "price": 4999,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77",
+      "description": "A versatile streetwear sneaker with a classic silhouette."
+    },
+    {
+      "id": 7,
+      "name": "Ultraboost",
+      "brand": "Adidas",
+      "category": "running",
+      "price": 15999,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+      "description": "A lightweight running shoe designed for comfort and performance."
+    },
+    {
+      "id": 8,
+      "name": "Pegasus 41",
+      "brand": "Nike",
+      "category": "running",
+      "price": 11895,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1605348532760-6753d2c43329",
+      "description": "A responsive running shoe suitable for daily workouts."
+    },
+    {
+      "id": 9,
+      "name": "530",
+      "brand": "New Balance",
+      "category": "casual",
+      "price": 11999,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1539185441755-769473a23570",
+      "description": "A retro-inspired sneaker with a comfortable everyday fit."
+    },
+    {
+      "id": 10,
+      "name": "Stan Smith",
+      "brand": "Adidas",
+      "category": "casual",
+      "price": 7999,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28",
+      "description": "A clean and minimal sneaker for effortless everyday styling."
+    },
+    {
+      "id": 11,
+      "name": "Air Jordan 1",
+      "brand": "Nike",
+      "category": "hightops",
+      "price": 16995,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3",
+      "description": "An iconic high-top sneaker inspired by basketball culture."
+    },
+    {
+      "id": 12,
+      "name": "Chuck Taylor",
+      "brand": "Converse",
+      "category": "hightops",
+      "price": 5499,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1607522370275-f14206abe5d3",
+      "description": "A timeless high-top sneaker with a classic canvas design."
+    }
+  ],
+  "wishlist": [
+    {
+      "id": 1,
+      "name": "Air Force 1",
+      "brand": "Nike",
+      "category": "men",
+      "price": 7495,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+      "description": "A classic sneaker designed for everyday comfort and timeless style."
+    }
+  ],
+  "cart": []
+}
